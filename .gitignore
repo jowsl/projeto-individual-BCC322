@@ -1,0 +1,7 @@
+test/test
+src/exe
+*.o
+*.exe
+*.so
+*.a
+*.dll
